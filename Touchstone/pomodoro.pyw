@@ -83,4 +83,4 @@ while True:
     time.sleep(30)
     timenow = t_now.strftime("%H:%M:%S")
 
-#end of program, thank you Sophia assessor, have a good day!#
+#end of program, have a good day!#
