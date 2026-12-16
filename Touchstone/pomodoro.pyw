@@ -64,7 +64,7 @@ while True:
         user_ans = messagebox.askyesno(
             "Pomodoro Finished!", "Would you like to start another Pomodoro?"
         )
-        #if answer is tes, start another session#
+        #if answer is yes, start another session#
         if user_ans: 
             total_pomodoros += 1
             t_now = dt.datetime.now()
